@@ -2,6 +2,12 @@
 MUI TextEditor MCC class - ChangeLog
 ------------------------------------
 
+2026-12-31 Tomasz Staniak <68373859+tomaszstaniak@users.noreply.github.com>
+
+  * mcc/Dispatcher.c, mcc/Methods.c: MUIM_TextEditor_InsertText now returns
+    FALSE if the import hook rejected the text. The cursor stays where it was
+    and nothing is added to the undo buffer in this case.
+
 2022-04-21 Thore Böckelmann <tboeckel@gmx.de>
 
   * mcc/Dispatcher.c: implemented the attributes MUIA_TextEditor_FreeHoriz/Vert
